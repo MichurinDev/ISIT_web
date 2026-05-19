@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Locus — interior design inspiration and aesthetic visuals for your home.">
+  <title>Locus — Interior Design Inspiration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#hero" class="logo" aria-label="Locus — home">
+        <img src="assets/images/logo.svg" alt="" width="120" height="32" class="logo__img">
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="nav-menu" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link nav__link--active">Home</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+          <li><a href="#projects" class="nav__link">Location</a></li>
+          <li><a href="#mission" class="nav__link">About Us</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <section class="hero" id="hero">
+    <div class="hero__inner container">
+      <div class="hero__content reveal">
+        <h1 class="hero__title">Get the inspiration of interior design here</h1>
+        <p class="hero__text">Interior design is the art and science of enhancing the interior of a building to achieve a healthier and more aesthetically pleasing environment for the people using the space.</p>
+        <a href="#how-it-works" class="btn btn--primary hero__btn">Let's go</a>
+      </div>
+      <div class="hero__visual reveal reveal--delay">
+        <div class="hero__blob" aria-hidden="true">
+          <img src="assets/images/hero-illustration.png" alt="3D interior design composition with chair, plants, and geometric shapes" class="hero__img" width="500" height="500" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how-it-works">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="section-head__title">How it works</h2>
+        <p class="section-head__subtitle">Spice up your space even simpler than you think</p>
+      </header>
+      <div class="how__card reveal">
+        <div class="how__media">
+          <img src="assets/images/how-it-works.jpg" alt="Modern living room with leather chair and fireplace" class="how__img" width="800" height="600" loading="lazy">
+        </div>
+        <div class="how__panel">
+          <p class="how__text">We provide design and build for commercial building, interior and furniture to improve the better life.</p>
+          <a href="#" class="how__video-link">
+            <span class="how__play" aria-hidden="true">
+              <span class="how__play-ring"></span>
+              <span class="how__play-btn">
+                <img src="assets/images/play-icon.svg" alt="" width="20" height="20">
+              </span>
+            </span>
+            <span class="how__video-label">SEE VIDEO</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission" id="mission">
+    <div class="container mission__inner">
+      <div class="mission__media reveal">
+        <img src="assets/images/mission.jpg" alt="Living room with teal sofa and abstract wall art" class="mission__img" width="500" height="750" loading="lazy">
+      </div>
+      <div class="mission__content reveal reveal--delay">
+        <h2 class="mission__title">Our mission is to deliver aesthetic visual for your home</h2>
+        <p class="mission__text">By applying basic psychology principles, we are going to explain how perception works and how we can use this understanding to maximise the space that we occupy in our homes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <header class="section-head section-head--decor reveal">
+        <h2 class="section-head__title">Our project</h2>
+        <p class="section-head__subtitle">Introducing our first official project</p>
+        <span class="section-head__lines" aria-hidden="true"></span>
+      </header>
+      <div class="projects__grid">
+        <article class="project-card project-card--left reveal">
+          <h3 class="project-card__title">Project Livingroom</h3>
+          <p class="project-card__text">A simple guide to create the perfect livingroom for . Night Watc works beautifully in a wide gamut of arrangements.</p>
+          <div class="project-card__media project-card__media--arch">
+            <img src="assets/images/project-livingroom.jpg" alt="Dark green living room with leather sofa" width="564" height="787" loading="lazy">
+          </div>
+        </article>
+        <article class="project-card project-card--center reveal reveal--delay">
+          <div class="project-card__media project-card__media--circle">
+            <img src="assets/images/project-workspace.jpg" alt="Bright workspace with green chairs and mood board" width="564" height="845" loading="lazy">
+          </div>
+          <h3 class="project-card__title project-card__title--center">Project workspace</h3>
+          <p class="project-card__text project-card__text--center">A simple guide to create the perfect livingroom for . Night Watc works beautifully in a wide gamut of arrangements.</p>
+        </article>
+        <article class="project-card project-card--right reveal reveal--delay-2">
+          <h3 class="project-card__title">Library</h3>
+          <p class="project-card__text">A simple guide to create the perfect livingroom for . Night Watc works beautifully in a wide gamut of arrangements.</p>
+          <div class="project-card__media project-card__media--arch">
+            <img src="assets/images/project-library.jpg" alt="Interior with floor-to-ceiling bookshelf" width="564" height="844" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonial" id="testimonial">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="section-head__title">Testimonial</h2>
+      </header>
+      <ul class="testimonial__logos reveal" aria-label="Partner companies">
+        <li><img src="assets/images/logo-klamby.png" alt="KLAMBY" width="140" height="53" loading="lazy"></li>
+        <li><img src="assets/images/logo-magnetfit.png" alt="Magnetfit" width="140" height="53" loading="lazy"></li>
+        <li><img src="assets/images/logo-zalora.png" alt="ZALORA" width="120" height="18" loading="lazy"></li>
+        <li><img src="assets/images/logo-geulis.png" alt="Geulis" width="100" height="40" loading="lazy"></li>
+      </ul>
+      <div class="testimonial__card reveal">
+        <div class="testimonial__photo">
+          <img src="assets/images/testimonial-user.jpg" alt="Client at a modern home office desk" width="500" height="750" loading="lazy">
+        </div>
+        <div class="testimonial__panel">
+          <ul class="stats">
+            <li class="stats__item">
+              <span class="stats__number" data-count="105">0</span>
+              <span class="stats__label">project done</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__number" data-count="12">0</span>
+              <span class="stats__label">years of experience</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__number" data-count="10" data-suffix="+">0</span>
+              <span class="stats__label">big company partnership</span>
+            </li>
+          </ul>
+          <blockquote class="quote">
+            <span class="quote__mark" aria-hidden="true">"</span>
+            <p class="quote__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <footer class="quote__author">— Roscoe</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <header class="contact__head reveal">
+        <h2 class="contact__title">Contact Us</h2>
+        <p class="contact__subtitle">Have any questions?<br>Want help before getting started?</p>
+        <span class="section-head__lines section-head__lines--left" aria-hidden="true"></span>
+      </header>
+      <form class="contact__form reveal reveal--delay" action="#" method="post" novalidate>
+        <div class="form-group">
+          <label for="fullname" class="visually-hidden">Full name</label>
+          <input type="text" id="fullname" name="fullname" class="form-input" placeholder="Full name" required autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="email" class="visually-hidden">Email address</label>
+          <input type="email" id="email" name="email" class="form-input" placeholder="Email address" required autocomplete="email">
+        </div>
+        <div class="form-group form-group--full">
+          <label for="description" class="visually-hidden">Description</label>
+          <textarea id="description" name="description" class="form-input form-input--textarea" placeholder="Description" rows="5"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary">Send now</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
